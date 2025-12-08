@@ -1,7 +1,7 @@
 import express from 'express'
 import User from '../models/User.js'
 import Product from '../models/Product.js'
-import auth from './authMiddleware.js' // We'll create this for protected routes
+import auth from '../authMiddleware.js' // We'll create this for protected routes
 
 const router = express.Router()
 

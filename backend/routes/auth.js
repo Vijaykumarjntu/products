@@ -7,7 +7,7 @@ import jwt from 'jsonwebtoken'
 
 const router = express.Router()
 
-router.post("/", async (req, res) => {
+router.post("/register", async (req, res) => {
     const {name,email,password} = req.body
     console.log("this is the password");
     console.log(password);
@@ -18,7 +18,7 @@ router.post("/", async (req, res) => {
     console.log("user detailed saved successfully");
 })
 
-router.get("/",async(req,res)=>{
+router.post("/login",async(req,res)=>{
     const {name,email,password} = req.body 
     const existingUser = await user.findOne({name})
     if(!existingUser){
